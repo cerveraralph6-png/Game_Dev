@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ubm3ywobov7j"]
+
+[ext_resource type="Texture2D" uid="uid://88ysx22upwtk" path="res://echoes of you.png" id="1_43g8a"]
+
+[node name="EchoesOfYou" type="Sprite2D"]
+position = Vector2(577, 322)
+scale = Vector2(0.8984375, 0.8888889)
+texture = ExtResource("1_43g8a")

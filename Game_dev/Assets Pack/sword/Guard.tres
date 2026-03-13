@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://5jhghytg2m0i"]
+
+[resource]
+resource_name = "Guard"
+cull_mode = 2
+albedo_color = Color(0.67601854, 0.662206, 0.28597414, 1)
+metallic = 0.32283464
+roughness = 0.21338584

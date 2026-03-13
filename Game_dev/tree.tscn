@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://bn3ucjor5s5p2"]
+
+[ext_resource type="PackedScene" uid="uid://ct1xsghwx8p46" path="res://Assets Pack/pinetree.glb" id="1_brfkd"]
+[ext_resource type="Shader" uid="uid://c4ttypswkr88c" path="res://tree.gdshader" id="2_nnvrw"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_nnvrw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gvmkm"]
+render_priority = 2
+shader = ExtResource("2_nnvrw")
+shader_parameter/sway_strength = 0.1
+shader_parameter/sway_speed = 1.5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gvmkm"]
+size = Vector3(1, 2.9648438, 1)
+
+[node name="Tree" type="Node3D"]
+
+[node name="pinetree" parent="." instance=ExtResource("1_brfkd")]
+transform = Transform3D(1, 0, 0, 0, 4.129099, 0, 0, 0, 1, -0.04396054, 0, 0.2732435)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="pinetree"]
+physics_material_override = SubResource("PhysicsMaterial_nnvrw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="pinetree/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1.1031816, 0, 0, 0, 1.5005336, 0, 0, 0)
+material_override = SubResource("ShaderMaterial_gvmkm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pinetree/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5341797, 0)
+shape = SubResource("BoxShape3D_gvmkm")

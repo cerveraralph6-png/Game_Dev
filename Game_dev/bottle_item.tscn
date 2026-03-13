@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://b25pdl0a8mij1"]
+
+[ext_resource type="PackedScene" uid="uid://bj5323t2gy60l" path="res://pickable_itemBase.tscn" id="1_0ci5p"]
+[ext_resource type="PackedScene" uid="uid://b7pt7y7kb0afn" path="res://Assets Pack/tavernprops/bottlePurp.glb" id="2_qqx1o"]
+
+[node name="BottleItem" instance=ExtResource("1_0ci5p")]
+
+[node name="bottlePurp" parent="." index="1" instance=ExtResource("2_qqx1o")]

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c4wv5ma65xle4"]
+
+[resource]
+resource_name = "Steel2"
+cull_mode = 2
+albedo_color = Color(0.51575303, 0.5658497, 0.58522743, 1)
+roughness = 0.3

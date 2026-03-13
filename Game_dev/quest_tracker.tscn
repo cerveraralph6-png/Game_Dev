@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://c4xe6w4qjshwf"]
+
+[ext_resource type="Script" uid="uid://ddngna8fy8rda" path="res://quest_tracker.gd" id="1_ui4n4"]
+
+[node name="QuestTracker" type="CanvasLayer"]
+script = ExtResource("1_ui4n4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 423.0
+offset_bottom = 221.0
+
+[node name="TorchesLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+vertical_alignment = 1
+
+[node name="SwordsLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="BottlesLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2

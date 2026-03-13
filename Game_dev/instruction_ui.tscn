@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://mebs6x20h8ny"]
+
+[ext_resource type="Script" uid="uid://c6ok337il6joy" path="res://instruction_ui.gd" id="1_ading"]
+
+[node name="InstructionUI" type="CanvasLayer"]
+script = ExtResource("1_ading")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = 226.0
+offset_top = 82.0
+offset_right = 893.0
+offset_bottom = 516.0
+color = Color(0, 0, 0, 0.6627451)
+
+[node name="Label" type="Label" parent="."]
+offset_left = 393.0
+offset_top = 140.0
+offset_right = 754.0
+offset_bottom = 449.0
+text = "[ CONTROLS ]
+
+Movements:    W, A, S, D
+Jump:         Space Bar
+Attack:       Right Click
+Roll:         C
+Sprint Roll:  Shift + C
+
+Press 'E' to Close
+Press 'I' to show/hide controls"
+horizontal_alignment = 1

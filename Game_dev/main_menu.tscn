@@ -1,0 +1,170 @@
+[gd_scene load_steps=6 format=3 uid="uid://bu6o22hoyh63i"]
+
+[ext_resource type="Script" uid="uid://dpk10m75l2e3k" path="res://main_menu.gd" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://88ysx22upwtk" path="res://echoes of you.png" id="2_fu7sn"]
+[ext_resource type="AudioStream" uid="uid://b07y54oc58k34" path="res://Main_Menu_Music_bg.mp3" id="3_fu7sn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fu7sn"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7vrkn")
+
+[node name="EchoesOfYou" type="Sprite2D" parent="."]
+position = Vector2(574.00006, 324)
+scale = Vector2(0.903125, 0.90555555)
+texture = ExtResource("2_fu7sn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EchoesOfYou"]
+offset_left = -259.1274
+offset_top = -94.61897
+offset_right = 238.87259
+offset_bottom = 291.38104
+alignment = 1
+
+[node name="Button" type="Button" parent="EchoesOfYou/VBoxContainer"]
+layout_mode = 2
+text = "PLAY"
+
+[node name="Button3" type="Button" parent="EchoesOfYou/VBoxContainer"]
+layout_mode = 2
+text = "SETTINGS"
+
+[node name="Button4" type="Button" parent="EchoesOfYou/VBoxContainer"]
+layout_mode = 2
+text = "ABOUT"
+
+[node name="Button2" type="Button" parent="EchoesOfYou/VBoxContainer"]
+layout_mode = 2
+text = "QUIT"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_fu7sn")
+volume_db = -0.882
+autoplay = true
+
+[node name="SettingsPanel" type="Panel" parent="."]
+visible = false
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -275.0
+offset_top = -268.0
+offset_right = 268.0
+offset_bottom = 239.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_fu7sn")
+
+[node name="Label" type="Label" parent="SettingsPanel"]
+layout_mode = 0
+offset_left = 212.0
+offset_top = 157.0
+offset_right = 310.0
+offset_bottom = 184.0
+scale = Vector2(1.35, 1.35)
+text = "Volume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="SettingsPanel"]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 200.0
+offset_right = 430.0
+offset_bottom = 226.0
+value = 80.0
+
+[node name="Label2" type="Label" parent="SettingsPanel"]
+layout_mode = 0
+offset_left = 189.0
+offset_top = 228.0
+offset_right = 318.0
+offset_bottom = 255.0
+scale = Vector2(1.35, 1.35)
+text = "Graphics Quality"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OptionButton" type="OptionButton" parent="SettingsPanel"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 276.0
+offset_right = 474.0
+offset_bottom = 296.0
+
+[node name="SettingsBackButton" type="Button" parent="SettingsPanel"]
+layout_mode = 0
+offset_left = 227.0
+offset_top = 355.0
+offset_right = 322.0
+offset_bottom = 395.0
+text = "Back"
+
+[node name="AboutPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -418.0
+offset_top = -233.0
+offset_right = 422.0
+offset_bottom = 253.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_jix8l")
+
+[node name="Label" type="Label" parent="AboutPanel"]
+layout_mode = 0
+offset_left = 149.0
+offset_top = 36.0
+offset_right = 708.0
+offset_bottom = 371.0
+text = "Lorem ipsum dolor sit amet, 
+consectetur adipiscing elit, 
+sed do eiusmod tempor 
+incididunt ut labore et 
+dolore magna aliqua. Ut 
+enim ad minim veniam, quis 
+nostrud exercitation ullamco laboris nisi ut aliquip ex ea 
+commodo consequat. Duis 
+aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
+fugiat nulla pariatur. 
+Excepteur sint occaecat 
+cupidatat non proident, sunt in culpa qui officia deserunt
+ mollit anim id est laborum."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AboutBackButton" type="Button" parent="AboutPanel"]
+layout_mode = 0
+offset_left = 389.0
+offset_top = 404.0
+offset_right = 476.0
+offset_bottom = 443.0
+text = "BACK"
+
+[connection signal="pressed" from="EchoesOfYou/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="EchoesOfYou/VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="EchoesOfYou/VBoxContainer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="EchoesOfYou/VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="value_changed" from="SettingsPanel/HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="item_selected" from="SettingsPanel/OptionButton" to="." method="_on_option_button_item_selected"]
+[connection signal="pressed" from="SettingsPanel/SettingsBackButton" to="." method="_on_settings_back_button_pressed"]
+[connection signal="pressed" from="AboutPanel/AboutBackButton" to="." method="_on_about_back_button_pressed"]

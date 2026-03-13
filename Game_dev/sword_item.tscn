@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://bo88we21ix4sr"]
+
+[ext_resource type="PackedScene" uid="uid://bj5323t2gy60l" path="res://pickable_itemBase.tscn" id="1_75lc8"]
+[ext_resource type="PackedScene" uid="uid://b8lhapq87v4d8" path="res://Assets Pack/Sword.glb" id="2_udw83"]
+
+[node name="SwordItem" instance=ExtResource("1_75lc8")]
+item_type = "swords"
+
+[node name="Sword" parent="." index="1" instance=ExtResource("2_udw83")]

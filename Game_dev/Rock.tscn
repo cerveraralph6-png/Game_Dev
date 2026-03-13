@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4kg2i8n73b8d"]
+
+[ext_resource type="PackedScene" uid="uid://bl15srrqxt0qh" path="res://Assets Pack/CliffProps/cliffProps1.glb" id="1_6r1ml"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6r1ml"]
+size = Vector3(1.9515686, 1.9865723, 1.1386719)
+
+[node name="Rock" type="Node3D"]
+
+[node name="cliffProps1" parent="." instance=ExtResource("1_6r1ml")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27494657, 0, 0.65822697)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="cliffProps1"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="cliffProps1/StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="cliffProps1/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.009048462, 1.0540771, -0.06933594)
+shape = SubResource("BoxShape3D_6r1ml")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://bj5323t2gy60l"]
+
+[ext_resource type="Script" uid="uid://dxjx2jpca7lq2" path="res://pickable_item.gd" id="1_t0v5m"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_t0v5m"]
+height = 1.1774597
+radius = 0.3256836
+
+[node name="PickableItemBase" type="Area3D"]
+script = ExtResource("1_t0v5m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1.1010429, 0, 0, 0, 1, 0, 0.6669769, 0)
+shape = SubResource("CylinderShape3D_t0v5m")

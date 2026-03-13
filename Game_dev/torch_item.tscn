@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://dg1dqjccsytia"]
+
+[ext_resource type="PackedScene" uid="uid://bj5323t2gy60l" path="res://pickable_itemBase.tscn" id="1_8mff4"]
+[ext_resource type="PackedScene" uid="uid://c0p8gys0p7i5y" path="res://Assets Pack/tavernprops/torch.glb" id="2_p4w17"]
+
+[node name="TorchItem" instance=ExtResource("1_8mff4")]
+item_type = "torches"
+
+[node name="torch" parent="." index="1" instance=ExtResource("2_p4w17")]
