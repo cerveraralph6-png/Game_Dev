@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxcpfmctcl6hq"]
+
+[ext_resource type="PackedScene" uid="uid://cw1ft37mx4n5e" path="res://Assets Pack/grass.glb" id="1_kl2qe"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="grass" parent="." instance=ExtResource("1_kl2qe")]
+transform = Transform3D(1.79738, 0, 0, 0, 1.759738, 0, 0, 0, 2.0544443, -0.0003612446, 0.23764008, 7.987728e-05)
+
+[node name="grass2" parent="." instance=ExtResource("1_kl2qe")]
+transform = Transform3D(0.7373365, 0, 1.140579, 0, 1.759738, 0, -2.3279023, 0, 0.36126533, -0.0014410433, 0.23764008, 0.000426982)
